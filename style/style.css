@@ -55,13 +55,12 @@ form{
   cursor: pointer;
 }
 .todo{
-  padding: 14px 50px;
+  padding: 14px 10px;
   border: 1px solid #000000;
   border-radius: 12px;
   background-color: #B6DBE3;
   display: flex;
   flex-direction: row;
-  gap: 10px;
   align-items: center;
   justify-content: space-between;
 }
@@ -75,6 +74,10 @@ form{
   line-height: 140%;
   flex-grow: 1;
   font-weight: 400;
+}
+.todo-text{
+  flex: 1;  
+  margin: 0  50px 0 10px; 
 }
 .delete-btn {
   padding: 3px;

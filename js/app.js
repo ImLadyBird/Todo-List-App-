@@ -60,6 +60,7 @@ function createElement(){
 
 function deleteNote(id){
   todos = todos.filter((item) => item.id !== id);
+  saveTodo()
   createElement();
 }
 

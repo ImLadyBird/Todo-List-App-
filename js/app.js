@@ -14,7 +14,7 @@ function addNoteFunc(){
 
   if(inpTxt.length > 0){
     todos.push({
-      id : parseInt(Math.random()*100),
+      id : Date.now(),
       task : inpTxt,
       isChecked : false
     })
